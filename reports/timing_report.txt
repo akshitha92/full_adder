@@ -1,0 +1,60 @@
+Information: The stitching and editing of coupling caps is turned OFF for design 'half_adder_lib:half_adder.design'. (TIM-125)
+Information: Design half_adder has 6 nets, 0 global routed, 4 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'half_adder'. (NEX-022)
+---extraction options---
+Corner: default
+Global options:
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 1
+ extract.connect_open           : true
+ extract.enable_coupling_cap    : false
+Extracting design: half_adder 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 4 nets are successfully extracted. (NEX-028)
+Warning: Advanced receiver model has not been enabled for detailed routed design. (TIM-204)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 4, routed nets = 4, across physical hierarchy nets = 0, parasitics cached nets = 4, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : half_adder
+Version: X-2025.06-SP2
+Date   : Wed Dec  9 04:20:59 2026
+****************************************
+
+  Startpoint: a (input port clocked by virt_clk)
+  Endpoint: sum (output port clocked by virt_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock virt_clk (rise edge)                       0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             0.50      0.50 f
+  a (in)                                           0.00      0.50 f
+  U2/Z (XOR2_X1)                                   0.05      0.55 f
+  sum (out)                                        0.00      0.55 f
+  data arrival time                                          0.55
+
+  clock virt_clk (rise edge)                       5.00      5.00
+  clock network delay (ideal)                      0.00      5.00
+  output external delay                           -0.50      4.50
+  data required time                                         4.50
+  ------------------------------------------------------------------------
+  data required time                                         4.50
+  data arrival time                                         -0.55
+  ------------------------------------------------------------------------
+  slack (MET)                                                3.95
+
+
+1

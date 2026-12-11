@@ -1,0 +1,83 @@
+(DELAYFILE
+(SDFVERSION "OVI 2.1")
+(DESIGN "full_adder")
+// Mode: default  corner: default
+// setup active,  hold active
+(DATE "Thu Dec 10 03:44:38 2026")
+(PROGRAM "Synopsys icc2")
+(VERSION "X-2025.06-SP2")
+(DIVIDER /)
+(TIMESCALE 1ns)
+(CELL
+  (CELLTYPE "XOR2_X1")
+  (INSTANCE U3 )
+  (DELAY
+    (ABSOLUTE
+    (COND (B == 1'b0) (IOPATH A Z (0.04::0.04)(0.04::0.04)))
+    (COND (B == 1'b1) (IOPATH A Z (0.02::0.02)(0.01::0.01)))
+    (COND (A == 1'b0) (IOPATH B Z (0.04::0.04)(0.05::0.05)))
+    (COND (A == 1'b1) (IOPATH B Z (0.03::0.03)(0.02::0.02)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "XOR2_X1")
+  (INSTANCE U4 )
+  (DELAY
+    (ABSOLUTE
+    (COND (B == 1'b0) (IOPATH A Z (0.06::0.06)(0.05::0.05)))
+    (COND (B == 1'b1) (IOPATH A Z (0.04::0.04)(0.02::0.02)))
+    (COND (A == 1'b0) (IOPATH B Z (0.05::0.05)(0.06::0.06)))
+    (COND (A == 1'b1) (IOPATH B Z (0.04::0.04)(0.02::0.02)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "INV_X1")
+  (INSTANCE U5 )
+  (DELAY
+    (ABSOLUTE
+    (IOPATH A ZN (0.01::0.01)(0.01::0.01))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "AOI22_X1")
+  (INSTANCE U6 )
+  (DELAY
+    (ABSOLUTE
+    (COND (A2 == 1'b1) && (B1 == 1'b0) && (B2 == 1'b0) (IOPATH A1 ZN (0.02::0.02)(0.01::0.01)))
+    (COND (A2 == 1'b1) && (B1 == 1'b0) && (B2 == 1'b1) (IOPATH A1 ZN (0.02::0.02)(0.01::0.01)))
+    (COND (A2 == 1'b1) && (B1 == 1'b1) && (B2 == 1'b0) (IOPATH A1 ZN (0.03::0.03)(0.01::0.01)))
+    (COND (A1 == 1'b1) && (B1 == 1'b0) && (B2 == 1'b0) (IOPATH A2 ZN (0.02::0.02)(0.01::0.01)))
+    (COND (A1 == 1'b1) && (B1 == 1'b0) && (B2 == 1'b1) (IOPATH A2 ZN (0.03::0.03)(0.01::0.01)))
+    (COND (A1 == 1'b1) && (B1 == 1'b1) && (B2 == 1'b0) (IOPATH A2 ZN (0.03::0.03)(0.01::0.01)))
+    (COND (A1 == 1'b0) && (A2 == 1'b0) && (B2 == 1'b1) (IOPATH B1 ZN (0.03::0.03)(0.03::0.03)))
+    (COND (A1 == 1'b0) && (A2 == 1'b1) && (B2 == 1'b1) (IOPATH B1 ZN (0.04::0.04)(0.02::0.02)))
+    (COND (A1 == 1'b1) && (A2 == 1'b0) && (B2 == 1'b1) (IOPATH B1 ZN (0.04::0.04)(0.02::0.02)))
+    (COND (A1 == 1'b0) && (A2 == 1'b0) && (B1 == 1'b1) (IOPATH B2 ZN (0.03::0.03)(0.02::0.02)))
+    (COND (A1 == 1'b0) && (A2 == 1'b1) && (B1 == 1'b1) (IOPATH B2 ZN (0.04::0.04)(0.01::0.01)))
+    (COND (A1 == 1'b1) && (A2 == 1'b0) && (B1 == 1'b1) (IOPATH B2 ZN (0.04::0.04)(0.02::0.02)))
+    )
+  )
+)
+(CELL
+  (CELLTYPE "full_adder")
+  (INSTANCE)
+  (DELAY
+    (ABSOLUTE
+    (INTERCONNECT a U6/A2 (0.00::0.00))
+    (INTERCONNECT a U4/A (0.00::0.00)(0.00::0.00))
+    (INTERCONNECT b U6/A1 (0.00::0.00)(0.00::0.00))
+    (INTERCONNECT b U4/B (0.00::0.00))
+    (INTERCONNECT c U6/B2 (0.00::0.00))
+    (INTERCONNECT c U3/A (0.00::0.00))
+    (INTERCONNECT U4/Z U6/B1 (0.00::0.00))
+    (INTERCONNECT U4/Z U3/B (0.00::0.00))
+    (INTERCONNECT U6/ZN U5/A (0.00::0.00))
+    (INTERCONNECT U3/Z sum (0.00::0.00))
+    (INTERCONNECT U5/ZN carry (0.00::0.00))
+    )
+  )
+)
+)

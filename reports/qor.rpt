@@ -1,0 +1,78 @@
+****************************************
+Report : qor
+Design : full_adder
+Version: X-2025.06-SP2
+Date   : Thu Dec 10 03:44:38 2026
+****************************************
+
+
+Scenario           'default'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                      2
+Critical Path Length:              0.61
+Critical Path Slack:               3.89
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              0
+Hierarchical Port Count:              0
+Leaf Cell Count:                      4
+Buf/Inv Cell Count:                   1
+Buf Cell Count:                       0
+Inv Cell Count:                       1
+Combinational Cell Count:             4
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:                0
+   Integrated Clock-Gating Cell Count:                     0
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       0
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            0.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:                5.05
+Noncombinational Area:             0.00
+Buf/Inv Area:                      0.53
+Total Buffer Area:                 0.00
+Total Inverter Area:               0.53
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                      20.70
+Net YLength:                      22.63
+----------------------------------------
+Cell Area (netlist):                              5.05
+Cell Area (netlist and physical only):            5.05
+Net Length:                       43.33
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:                 9
+Nets with Violations:                 0
+Max Trans Violations:                 0
+Max Cap Violations:                   0
+----------------------------------------
+
+1
