@@ -1,0 +1,59 @@
+$date
+	Thu Dec 10 03:05:35 2026
+$end
+
+$version
+	Synopsys VCS version X-2025.06-SP2_Full64
+$end
+
+$timescale
+	1s
+$end
+
+$comment Csum: 1 4825e449a6ba0e26 $end
+
+
+$scope module full_adder_tb $end
+$var reg 1 ! a $end
+$var reg 1 " b $end
+$var reg 1 # c $end
+$var wire 1 $ sum $end
+$var wire 1 % carry $end
+$upscope $end
+
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+0#
+0%
+0$
+$end
+#10
+1#
+1$
+#20
+1"
+0#
+#30
+1#
+1%
+0$
+#40
+1!
+0"
+0#
+1$
+0%
+#50
+1#
+1%
+0$
+#60
+1"
+0#
+#70
+1#
+1$
