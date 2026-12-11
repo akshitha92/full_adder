@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : full_adder
+Version: X-2025.06-SP2
+Date   : Thu Dec 10 03:42:53 2026
+****************************************
+
+Operating Conditions: typical   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+  Startpoint: b (input port clocked by virt_clk)
+  Endpoint: carry (output port clocked by virt_clk)
+  Path Group: virt_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  full_adder         5K_hvratio_1_1        NangateOpenCellLibrary
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock virt_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     0.50       0.50 f
+  b (in)                                   0.00       0.50 f
+  U4/Z (XOR2_X1)                           0.08       0.58 f
+  U6/ZN (AOI22_X1)                         0.06       0.63 r
+  U5/ZN (INV_X1)                           0.02       0.65 f
+  carry (out)                              0.00       0.65 f
+  data arrival time                                   0.65
+
+  clock virt_clk (rise edge)               5.00       5.00
+  clock network delay (ideal)              0.00       5.00
+  output external delay                   -0.50       4.50
+  data required time                                  4.50
+  -----------------------------------------------------------
+  data required time                                  4.50
+  data arrival time                                  -0.65
+  -----------------------------------------------------------
+  slack (MET)                                         3.85
+
+
+1
